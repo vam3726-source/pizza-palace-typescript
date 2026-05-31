@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("https://images.unsplash.com/photo-1604382354936-07c5d9983bd3");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  padding: 25px;
+  text-align: center;
+}
+
+h1 {
+  color: #ffcc00;
+  font-size: 55px;
+  text-shadow: 3px 3px 8px black;
+}
+
+.subtitle {
+  color: white;
+  font-size: 22px;
+}
+
+.menu h2 {
+  color: #ffcc00;
+  text-shadow: 2px 2px 5px black;
+}
+
+.pizza-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.pizza-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 22px;
+  padding: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+  transition: 0.3s;
+}
+
+.pizza-card:hover {
+  transform: translateY(-8px);
+}
+
+.pizza-photo {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.pizza-card h3 {
+  color: #c0392b;
+  font-size: 24px;
+}
+
+button {
+  background: linear-gradient(45deg, #ff9800, #e74c3c);
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.cart-open-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 900;
+  background: #27ae60;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  width: 90%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  background: #e74c3c;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.option-box {
+  background: #f7f7f7;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.option-box input {
+  margin-right: 8px;
+}
+
+.quantity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cart-item {
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+}
+
+.remove {
+  background: #e74c3c;
+}
+
+.place-order {
+  width: 100%;
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+}
+
+.modal input,
+.modal textarea,
+.modal select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal textarea {
+  height: 80px;
+  resize: none;
+}
+
+.receipt {
+  background: #f8fff8;
+}
+
+@media (max-width: 800px) {
+  h1 {
+    font-size: 38px;
+  }
+
+  .pizza-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .option-grid {
+    grid-template-columns: 1fr;
+  }
+}
